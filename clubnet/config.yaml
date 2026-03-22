@@ -1,0 +1,31 @@
+network:
+  subnet_uid: 1           # Subnet UID (use existing or create new)
+  chain_endpoint: "wss://entrypoint-finney.opentensor.ai:443"
+  hotkey: "default"      # Your hotkey name
+  coldkey: "clubnet"     # Your coldkey name
+  network: "finney"       # Bittensor network (finney/test/local)
+
+gossip:
+  fanout: 3
+  interval: 2.0
+  staleness: 30
+  max_peers: 10
+
+sensors:
+  poll_interval: 1.0
+  buffer_size: 100
+  retention: 3600
+
+agents:
+  decision_threshold: 0.75
+  learning_rate: 0.01
+  max_actions_per_cycle: 5
+
+logging:
+  level: "INFO"
+  transmit_to_admin: true
+  batch_size: 50
+  transmit_interval: 10.0
+
+node_id: null
+position: [0.0, 0.0]
